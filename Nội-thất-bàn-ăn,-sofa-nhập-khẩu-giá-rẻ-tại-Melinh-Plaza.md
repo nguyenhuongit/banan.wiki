@@ -6,7 +6,7 @@ Melinh Plaza chúng tôi xin giới thiệu tới khách hàng những sản ph�
 
 Chúng tôi luôn luôn cam kết về chất lượng cũng như giá cả đồ gỗ nội thất mà chúng tôi cung cấp với sản phẩm được phân phối tận tay người tiêu dùng.
 
-Chúng tôi những chuyên gia cung cấp đồ nội thất nhập khẩu, sofa nhap khau và ban an gia re phân phối tại Melinh Plaza.Chúng tôi cam kết tất cả nội thất đều là hàng chính Hãng.
+Chúng tôi những chuyên gia cung cấp đồ nội thất nhập khẩu, _**<a href="http://noithatmelinh.vn/" target="_blank">sofa nhap khau</a>**_ và **_<a href="http://noithatmelinh.vn/noi-that-phong-an.html" target="_blank">ban an gia re</a>_** phân phối tại Melinh Plaza.Chúng tôi cam kết tất cả nội thất đều là hàng chính Hãng.
 
 Liên hệ: 
 
