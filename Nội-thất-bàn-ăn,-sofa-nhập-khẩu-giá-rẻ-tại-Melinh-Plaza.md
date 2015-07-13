@@ -1,12 +1,12 @@
-Nội thất phòng ăn có thể kể đến như: bàn ăn mặt kính, bàn ăn mặt đá, bàn ăn mặt gỗ. Trong trang trí nội thất, bàn ăn luôn được ưu tiên hàng đầu vì nó thể hiện sự sang trọng trong căn nhà. 
+Ngày nay với nhu cầu sử dụng các đồ nội thất cho phòng ăn ngày càng gia tăng, đặc biệt là sản phẩm **_<a href="http://noithatmelinh.vn/ban-an-go.html" target="_blank">ban an</a>_** với nhiều kiểu dáng mẫu mà và chủng loại sang trọng cho khách hàng lựa chọn.
 
-Ngày nay với nhu cầu sử dụng các đồ nội thất cho phòng ăn ngày càng gia tăng, đặc biệt là sản phẩm  với nhiều kiểu dáng mẫu mà và chủng loại sang trọng cho khách hàng lựa chọn.
+Nội thất phòng ăn có thể kể đến như: bàn ăn mặt kính, bàn ăn mặt đá, bàn ăn mặt gỗ. Trong trang trí nội thất, bàn ăn luôn được ưu tiên hàng đầu vì nó thể hiện sự sang trọng trong căn nhà. 
 
 Melinh Plaza chúng tôi xin giới thiệu tới khách hàng những sản phẩm mẫu bàn ăn do các nhà thiết kế nội thất trong và ngoài nước sản xuất với nhiều mẫu mã và chủng loại sản phẩm đang được thịnh hành trên thị trường hiện nay.
 
 Chúng tôi luôn luôn cam kết về chất lượng cũng như giá cả đồ gỗ nội thất mà chúng tôi cung cấp với sản phẩm được phân phối tận tay người tiêu dùng.
 
-Chúng tôi những chuyên gia cung cấp đồ nội thất nhập khẩu,  và  phân phối tại Melinh Plaza.Chúng tôi cam kết tất cả nội thất đều là hàng chính Hãng.
+Chúng tôi những chuyên gia cung cấp đồ nội thất nhập khẩu, sofa nhap khau và ban an gia re phân phối tại Melinh Plaza.Chúng tôi cam kết tất cả nội thất đều là hàng chính Hãng.
 
 Liên hệ: 
 
